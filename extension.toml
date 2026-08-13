@@ -12,4 +12,4 @@ language = "Prisma"
 
 [grammars.prisma]
 repository = "https://github.com/TIRTAGT/tree-sitter-prisma"
-commit = "291369843f0283988b4ca584dbd61d5776cc4abc"
+commit = "6aa707e1e3dd2f04659fc1eef9fff5c386230c84"
