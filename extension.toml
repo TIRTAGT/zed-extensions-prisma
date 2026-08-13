@@ -11,5 +11,5 @@ name = "Prisma Language Server"
 language = "Prisma"
 
 [grammars.prisma]
-repository = "https://github.com/victorhqc/tree-sitter-prisma"
-commit = "3556b2c1f20ec9ac91e92d32c43d9d2a0ca3cc49"
+repository = "https://github.com/TIRTAGT/tree-sitter-prisma"
+commit = "291369843f0283988b4ca584dbd61d5776cc4abc"
